@@ -19,16 +19,3 @@ spec:
             tsigSecretSecretRef:
               name: acme-tsig-k8s
               key: secret
-      - selector:
-          dnsZones:
-            # TODO remove with zone transfers
-            - jemand771.net
-            - embed.works
-            - malware.zip
-            - no-bitch.es
-        dns01:
-          cloudflare:
-            email: jemand771@gmx.net
-            apiTokenSecretRef:
-              name: cf-secret
-              key: api-token
