@@ -5,6 +5,9 @@ resources:
   - ns.yaml
   - cloudflare-token.yaml
   - https://github.com/kubernetes-sigs/external-dns//kustomize?ref=v0.13.4
+replicas:
+  - name: external-dns
+    count: 0
 patches:
   - target:
       group: apps
