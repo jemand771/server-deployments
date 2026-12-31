@@ -1,0 +1,14 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  name: acme-tsig-k8s
+  namespace: cert-manager
+spec:
+  encryptedData:
+    secret: AgAixL0ZrkJ73HSvHDO0i0m9LAA6QWGeNbFH94t46lrMKW9W0CRZuGnFpheGCd7IJHWx9kwJAtPWANo/LFlqNYYC90IIaWw3FwEilhbvWaOuPOCl4QADl+xTji7nUkwx9SN6Ud8hWH7lsYKJe4sUzbM8fuwhcFrmSWEF08POJv7r3Fa+ggrK6OtmH01Q7VeYI+a9US5oLraDRZ3JShMCWR/WU0EfNy45k77I3gSckcIIMQlI2VpeR1gMzXRg9q8ZdcRZch8Kd7YPPxDiSsJ7Hvx/yAc1FdhtzmQDceVZy+rAh+4XKx3lSc96tfGRznI4sDQ5eqRBg7n7D0oQfsMZ+bOD7A+V9BOc4jLYFWk5H4QtxRsJp4V9pkF5FO0pQxEKG/f/SxW8HkvEcFmOuhJi8d8yp+S8jnplMqvzW719zQDwi2pBjPnlPKJgJ3rwLciOhOLANlEzOggAuq6ZumbdU2QI8K+D/EruVrFvUKQuyeV9w8V3J8UGVAZ4vCmQ5VPCShxy0yZnMBr71uVBz7PrhY+RvXhMYWlTmkxNHhF9R9d9zrbE0EwqbkilZ22/w8nVNyrsH8b4aC+2StA38kauTjh1Ou3PC5KtCfDDKrD+gmnl+ykeXl24X7CMF3c3Lt5dqvkbTEqsa/B7hCTc0zUaZDjmfS93NuQCK0Gi4jsOjKPLelTWvMp1VFUXd0cGp2xNTGGMfG4nIfPz8Y4teEbjJqCejW80oRwEUakNBOrTsxB2JhygwaLGdty/zfRGPg==
+  template:
+    metadata:
+      name: acme-tsig-k8s
+      namespace: cert-manager
+    type: Opaque

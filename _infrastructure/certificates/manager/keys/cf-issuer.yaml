@@ -11,6 +11,22 @@ spec:
     server: "https://acme-v02.api.letsencrypt.org/directory"
     solvers:
       - dns01:
+          rfc2136:
+            # cdns-treble -> cdns
+            nameserver: "88.99.147.182:53"
+            tsigKeyName: acme-k8s
+            tsigAlgorithm: HMACSHA256
+            tsigSecretSecretRef:
+              name: acme-tsig-k8s
+              key: secret
+      - selector:
+          dnsZones:
+            # TODO remove with zone transfers
+            - jemand771.net
+            - embed.works
+            - malware.zip
+            - no-bitch.es
+        dns01:
           cloudflare:
             email: jemand771@gmx.net
             apiTokenSecretRef:
